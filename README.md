@@ -1,0 +1,2 @@
+# <img src="https://cdn.simpleicons.org/apachekafka/231F20" width="40" height="40" /> APACHE KAFKA - Complete Documentation
+This documentation covers everything you need to know about Apache Kafka. While it is primarily known for its high-throughput event streaming, it is a powerful platform that automatically handles the storage, distribution, and real-time processing of massive data streams. After reading this, you will fully understand how to use it to keep your data pipelines running smoothly, reliably, and at scale.
